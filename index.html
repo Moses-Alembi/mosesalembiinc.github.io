@@ -3,1321 +3,176 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Moses Alembi — Communications · Creativity · Technology</title>
-  <meta name="description" content="Portfolio of a multidisciplinary communications and technology professional based in Kenya. Specialising in digital communications, creative production, and software development.">
-  <meta name="theme-color" content="#0b0b0c">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%230b0b0c'/><path d='M32 14 L46 32 L32 50 L18 32 Z' fill='%236b8e6b'/></svg>">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="lib/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="lib/owl.carousel.min.css">
+  <link rel="stylesheet" href="lib/owl.theme.default.min.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23ee8683%27/%3E%3Ctext x=%2732%27 y=%2743%27 text-anchor=%27middle%27 font-family=%27Arial%27 font-size=%2732%27 font-weight=%27bold%27 fill=%27white%27%3EMA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600,700|Nunito:400,700" rel="stylesheet">
+  <link rel="stylesheet" href="lib/animate.css">
+  <link rel="stylesheet" href="css/portfolio-upgrade.css">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --c-bg: #0b0b0c;
-      --c-bg-elevated: #141416;
-      --c-bg-soft: #1a1a1d;
-      --c-surface: #f6f5f1;
-      --c-surface-soft: #eceae3;
-      --c-text: #f2f1ec;
-      --c-text-muted: #a7a69f;
-      --c-text-dim: #6e6d67;
-      --c-text-inverse: #1a1a1d;
-      --c-accent: #6b8e6b;
-      --c-accent-soft: #8aa98a;
-      --c-accent-deep: #3f5a44;
-      --c-line: rgba(242, 241, 236, 0.08);
-      --c-line-strong: rgba(242, 241, 236, 0.18);
-      --f-serif: "Instrument Serif", Georgia, serif;
-      --f-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
-      --f-mono: "JetBrains Mono", ui-monospace, monospace;
-      --s-1: 0.25rem;
-      --s-2: 0.5rem;
-      --s-3: 1rem;
-      --s-4: 1.5rem;
-      --s-5: 2.5rem;
-      --s-6: 4rem;
-      --s-7: 6rem;
-      --s-8: 9rem;
-      --max-w: 1240px;
-      --radius: 4px;
-      --ease: cubic-bezier(0.22, 1, 0.36, 1);
-      --dur: 320ms;
-    }
-    /* iPortfolio inspired shell and brand palette */
-    :root { --c-bg:#fff; --c-bg-elevated:#f4fafd; --c-bg-soft:#eef5f8; --c-surface:#040b14; --c-surface-soft:#151f2b; --c-text:#272829; --c-text-muted:#555b62; --c-text-dim:#737b83; --c-text-inverse:#fff; --c-accent:#149ddd; --c-accent-soft:#149ddd; --c-accent-deep:#087db3; --c-line:rgba(4,11,20,.10); --c-line-strong:rgba(4,11,20,.2); --f-serif:"Raleway",sans-serif; --f-sans:"Roboto",sans-serif; --f-mono:"Poppins",sans-serif; --max-w:1140px; }
-    h1,h2,h3,h4 { font-family:"Raleway",sans-serif; font-weight:700; letter-spacing:0; }
-    body { font-family:"Roboto",sans-serif; }
-    .nav { background:#040b14; color:#fff; border:0; backdrop-filter:none; }
-    .nav__menu .nav__link.is-active::after { display:none; }
-    .nav__link,.eyebrow,.nav__name { font-family:"Poppins",sans-serif; }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: var(--f-sans);
-      font-size: 16px;
-      line-height: 1.6;
-      color: var(--c-text);
-      background: var(--c-bg);
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-
-    h1, h2, h3, h4 {
-      font-family: var(--f-serif);
-      font-weight: 400;
-      letter-spacing: -0.01em;
-      line-height: 1.1;
-      margin-bottom: 0.5em;
-    }
-    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
-    h2 { font-size: clamp(1.75rem, 3.5vw, 2.75rem); }
-    h3 { font-size: 1.35rem; }
-
-    p { margin-bottom: 1em; color: var(--c-text-muted); }
-    a { color: inherit; text-decoration: none; }
-    img { max-width: 100%; display: block; }
-
-    .container {
-      width: 100%;
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 var(--s-4);
-    }
-    .section { padding: var(--s-7) 0; scroll-margin-top: 80px; }
-    .section--soft { background: var(--c-bg-elevated); }
-    .section--light {
-      background: var(--c-surface);
-      color: var(--c-text-inverse);
-    }
-    .section--light p { color: rgba(26, 26, 29, 0.7); }
-
-    .eyebrow {
-      font-family: var(--f-mono);
-      font-size: 0.75rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--c-accent-soft);
-      margin-bottom: var(--s-3);
-      display: inline-flex;
-      align-items: center;
-      gap: var(--s-2);
-    }
-    .eyebrow::before {
-      content: '';
-      width: 24px;
-      height: 1px;
-      background: var(--c-accent);
-    }
-
-    .hairline { border-top: 1px solid var(--c-line); }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--s-2);
-      padding: 0.85rem 1.4rem;
-      border: 1px solid var(--c-line-strong);
-      border-radius: var(--radius);
-      font-size: 0.9rem;
-      letter-spacing: 0.02em;
-      transition: all var(--dur) var(--ease);
-      cursor: pointer;
-      background: transparent;
-      color: var(--c-text);
-    }
-    .btn:hover { border-color: var(--c-accent); color: var(--c-accent-soft); }
-    .btn--primary {
-      background: var(--c-accent-deep);
-      border-color: var(--c-accent-deep);
-      color: #f6f5f1;
-    }
-    .btn--primary:hover {
-      background: var(--c-accent);
-      border-color: var(--c-accent);
-      color: #0b0b0c;
-    }
-    .btn .arrow { transition: transform var(--dur) var(--ease); }
-    .btn:hover .arrow { transform: translateX(4px); }
-
-    :focus-visible {
-      outline: 2px solid var(--c-accent);
-      outline-offset: 3px;
-    }
-
-    ::selection { background: var(--c-accent-deep); color: var(--c-text); }
-
-    /* Reveal animations */
-    .reveal {
-      opacity: 0;
-      transform: translateY(12px);
-      transition: opacity 700ms var(--ease), transform 700ms var(--ease);
-    }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: none;
-    }
-
-    /* Navigation */
-    .nav {
-      position: fixed;
-      top: 0;
-      left: 0; bottom: 0; width: 300px; z-index: 1000;
-      display:flex; align-items:center; background:#040b14;
-      z-index: 50;
-      backdrop-filter: blur(10px);
-      background: #040b14;
-      border-right: 1px solid rgba(255,255,255,.08);
-    }
-    .nav__inner {
-      display:flex; height:100%; width:100%; flex-direction:column; justify-content:flex-start; padding:30px 20px; align-items:center;
-    }
-    .nav__brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-      font-family: var(--f-serif);
-      font-size: 1.25rem;
-    }
-    body { padding-left:300px; }
-    .nav__menu { display:block; width:100%; }
-    .nav__menu ul { flex-direction:column; gap:.35rem; }
-    .nav__link { display:block; padding:10px 15px; color:#c5cbd3; font-family:var(--f-mono); }
-    .nav__link:hover,.nav__link.is-active { color:#fff; }
-    .nav__cta { margin:1.25rem 0 0; }
-    .nav__mark { color: var(--c-accent); }
-    .nav__menu ul {
-      display: flex;
-      gap: 1.75rem;
-      list-style: none;
-    }
-    .nav__link {
-      font-size: 0.9rem;
-      color: var(--c-text-muted);
-      position: relative;
-      padding: 0.25rem 0;
-      transition: color var(--dur) var(--ease);
-    }
-    .nav__link:hover, .nav__link.is-active { color: var(--c-text); }
-    .nav__link.is-active::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: -4px;
-      height: 1px;
-      background: var(--c-accent);
-    }
-    .nav__cta { margin-left: 1.5rem; padding: 0.6rem 1rem; font-size: 0.85rem; }
-    .nav__toggle {
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      width: 32px;
-      height: 24px;
-      position: relative;
-    }
-    .nav__toggle span {
-      position: absolute;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      background: var(--c-text);
-      transition: transform var(--dur) var(--ease), top var(--dur) var(--ease);
-    }
-    .nav__toggle span:nth-child(1) { top: 4px; }
-    .nav__toggle span:nth-child(2) { top: 12px; }
-    .nav__toggle span:nth-child(3) { top: 20px; }
-
-    @media (max-width: 960px) {
-      body { padding-left:0; }
-      .nav { left:-100%; right:auto; width:min(300px,85vw); transition:left 600ms ease-in-out; }
-      .nav.is-open { left:0; }
-      .nav__inner { flex-direction:column; height:100%; padding:30px 20px; }
-      .nav__menu { position:static; display:block; width:100%; padding-top:20px; }
-      .nav__menu ul { flex-direction:column; gap:.35rem; width:100%; }
-      .nav__link { font-size:.95rem; font-family:"Poppins",sans-serif; }
-      .nav__toggle { display:block; position:fixed; right:18px; top:18px; z-index:1001; background:#149ddd; border-radius:50%; }
-      .nav__toggle span { background:#fff; }
-    }
-
-    /* Hero */
-    .hero { padding: var(--s-8) 0 var(--s-7); }
-    .hero__grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: var(--s-6);
-      align-items: end;
-    }
-    .hero__title em {
-      font-style: italic;
-      color: var(--c-accent-soft);
-    }
-    .hero__lede {
-      font-size: 1.15rem;
-      max-width: 52ch;
-      margin: var(--s-4) 0 var(--s-5);
-      color: var(--c-text-muted);
-    }
-    .hero__actions { display: flex; gap: var(--s-3); flex-wrap: wrap; }
-    .hero__meta dl {
-      display: grid;
-      gap: var(--s-3);
-      padding: var(--s-4);
-      border: 1px solid var(--c-line);
-      border-radius: var(--radius);
-    }
-    .hero__meta dt {
-      font-family: var(--f-mono);
-      font-size: 0.7rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--c-text-dim);
-      margin-bottom: 0.25rem;
-    }
-    .hero__meta dd { margin: 0; font-family: var(--f-serif); font-size: 1.1rem; }
-
-    @media (max-width: 860px) {
-      .hero { padding: var(--s-6) 0 var(--s-5); }
-      .hero__grid { grid-template-columns: 1fr; }
-    }
-
-    /* About */
-    .about__grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--s-6);
-    }
-    .about__content h3 { margin-top: var(--s-4); }
-    .about__content ul {
-      list-style: none;
-      color: var(--c-text-muted);
-    }
-    .about__content li {
-      padding: 0.5rem 0;
-      border-bottom: 1px solid var(--c-line);
-    }
-    .about__content li:last-child { border-bottom: none; }
-
-    @media (max-width: 860px) {
-      .about__grid { grid-template-columns: 1fr; }
-    }
-
-    /* Capabilities */
-    .section__head { max-width: 60ch; margin-bottom: var(--s-6); }
-    .cap-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: var(--s-4);
-    }
-    .cap {
-      padding: var(--s-4);
-      border: 1px solid var(--c-line);
-      border-radius: var(--radius);
-      background: var(--c-bg);
-      transition: border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
-    }
-    .cap:hover { border-color: var(--c-accent); transform: translateY(-2px); }
-    .cap__num {
-      font-family: var(--f-mono);
-      font-size: 0.75rem;
-      color: var(--c-accent-soft);
-      margin-bottom: var(--s-3);
-    }
-    .cap__title { font-size: 1.5rem; margin-bottom: var(--s-2); }
-    .cap__summary { font-size: 0.95rem; margin-bottom: var(--s-3); }
-    .cap__list {
-      list-style: none;
-      border-top: 1px solid var(--c-line);
-      padding-top: var(--s-3);
-      margin-bottom: var(--s-3);
-    }
-    .cap__list li {
-      font-size: 0.88rem;
-      color: var(--c-text-muted);
-      padding: 0.3rem 0;
-      border-bottom: 1px solid var(--c-line);
-    }
-    .cap__list li:last-child { border-bottom: none; }
-    .cap__link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-size: 0.85rem;
-      color: var(--c-accent-soft);
-    }
-    .cap__link .arrow { transition: transform var(--dur) var(--ease); }
-    .cap__link:hover .arrow { transform: translateX(4px); }
-
-    @media (max-width: 900px) { .cap-grid { grid-template-columns: 1fr; } }
-
-    /* Communications section */
-    .comm-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: var(--s-4);
-    }
-    .comm-item {
-      padding: var(--s-4);
-      border: 1px solid var(--c-line);
-      border-radius: var(--radius);
-      background: var(--c-bg);
-      transition: border-color var(--dur) var(--ease);
-    }
-    .comm-item:hover { border-color: var(--c-accent); }
-    .comm-item h3 { font-size: 1.25rem; margin-bottom: var(--s-2); }
-    .comm-item p { font-size: 0.9rem; }
-
-    /* Creative gallery */
-    .gallery-filters {
-      display: flex;
-      gap: var(--s-3);
-      margin-bottom: var(--s-5);
-      flex-wrap: wrap;
-    }
-    .filter-btn {
-      padding: 0.5rem 1rem;
-      border: 1px solid var(--c-line);
-      border-radius: var(--radius);
-      background: transparent;
-      color: var(--c-text-muted);
-      font-size: 0.85rem;
-      cursor: pointer;
-      transition: all var(--dur) var(--ease);
-    }
-    .filter-btn:hover, .filter-btn.is-active {
-      border-color: var(--c-accent);
-      color: var(--c-accent-soft);
-      background: var(--c-bg-elevated);
-    }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: var(--s-3);
-    }
-    .gallery-item {
-      aspect-ratio: 4 / 3;
-      background: var(--c-bg-soft);
-      border-radius: var(--radius);
-      overflow: hidden;
-      position: relative;
-      cursor: pointer;
-      transition: transform var(--dur) var(--ease);
-    }
-    .gallery-item:hover { transform: scale(1.02); }
-    .gallery-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .gallery-placeholder {
-      width: 100%;
-      height: 100%;
-      display: grid;
-      place-items: center;
-      font-family: var(--f-serif);
-      font-size: 2rem;
-      color: var(--c-text-dim);
-      background: linear-gradient(135deg, var(--c-bg-soft), var(--c-bg-elevated));
-    }
-    .gallery-item__overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(11, 11, 12, 0.9), transparent);
-      display: flex;
-      align-items: flex-end;
-      padding: var(--s-3);
-      opacity: 0;
-      transition: opacity var(--dur) var(--ease);
-    }
-    .gallery-item:hover .gallery-item__overlay { opacity: 1; }
-    .gallery-item__title {
-      color: var(--c-text);
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-
-    /* Technology */
-    .tech-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: var(--s-4);
-    }
-    .tech-item {
-      padding: var(--s-4);
-      border: 1px solid var(--c-line);
-      border-radius: var(--radius);
-      background: var(--c-bg);
-    }
-    .tech-item h3 { font-size: 1.25rem; margin-bottom: var(--s-2); }
-    .tech-item ul {
-      list-style: none;
-      color: var(--c-text-muted);
-      font-size: 0.9rem;
-    }
-    .tech-item li {
-      padding: 0.3rem 0;
-      padding-left: 1.5rem;
-      position: relative;
-    }
-    .tech-item li::before {
-      content: '→';
-      position: absolute;
-      left: 0;
-      color: var(--c-accent);
-    }
-
-    /* Projects */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-      gap: var(--s-4);
-    }
-    .pcard {
-      display: block;
-      border: 1px solid var(--c-line);
-      border-radius: var(--radius);
-      overflow: hidden;
-      background: var(--c-bg);
-      transition: border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
-    }
-    .pcard:hover { border-color: var(--c-accent); transform: translateY(-3px); }
-    .pcard__media {
-      aspect-ratio: 16 / 10;
-      background: var(--c-bg-soft);
-      overflow: hidden;
-    }
-    .pcard__media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 600ms var(--ease);
-    }
-    .pcard:hover .pcard__media img { transform: scale(1.03); }
-    .pcard__placeholder {
-      width: 100%;
-      height: 100%;
-      display: grid;
-      place-items: center;
-      font-family: var(--f-serif);
-      font-size: 3rem;
-      color: var(--c-text-dim);
-      background: linear-gradient(135deg, var(--c-bg-soft), var(--c-bg-elevated));
-    }
-    .pcard__body { padding: var(--s-4); }
-    .pcard__meta {
-      display: flex;
-      justify-content: space-between;
-      font-family: var(--f-mono);
-      font-size: 0.7rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--c-text-dim);
-      margin-bottom: var(--s-2);
-    }
-    .status {
-      padding: 0.15rem 0.5rem;
-      border-radius: 2px;
-      border: 1px solid var(--c-line-strong);
-    }
-    .status--completed { color: var(--c-accent-soft); border-color: var(--c-accent-deep); }
-    .status--ongoing { color: #d9b36a; border-color: #7a6230; }
-    .status--planned { color: var(--c-text-dim); }
-    .pcard__title { font-size: 1.4rem; margin-bottom: 0.5rem; }
-    .pcard__summary { font-size: 0.92rem; color: var(--c-text-muted); margin-bottom: var(--s-3); }
-    .pcard__foot {
-      font-size: 0.85rem;
-      color: var(--c-accent-soft);
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-    .pcard__foot .arrow { transition: transform var(--dur) var(--ease); }
-    .pcard:hover .pcard__foot .arrow { transform: translateX(4px); }
-
-    /* Case study detail */
-    .case-study {
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    .case-study__meta {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: var(--s-4);
-      padding: var(--s-4) 0;
-      margin: var(--s-4) 0;
-      border-top: 1px solid var(--c-line);
-      border-bottom: 1px solid var(--c-line);
-    }
-    .case-study__meta dt {
-      font-family: var(--f-mono);
-      font-size: 0.7rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--c-text-dim);
-      margin-bottom: 0.25rem;
-    }
-    .case-study__meta dd {
-      margin: 0;
-      font-family: var(--f-serif);
-      font-size: 1.05rem;
-    }
-    .case-study h2 { margin-top: var(--s-5); }
-    .case-study ul {
-      color: var(--c-text-muted);
-      margin-left: var(--s-4);
-      margin-bottom: var(--s-4);
-    }
-    .case-study li { margin-bottom: 0.5rem; }
-
-    /* Partnerships */
-    .partners-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: var(--s-3);
-    }
-    .partner {
-      padding: var(--s-3);
-      border: 1px solid var(--c-line);
-      border-radius: var(--radius);
-      background: var(--c-bg);
-      transition: border-color var(--dur) var(--ease);
-    }
-    .partner:hover { border-color: var(--c-accent); }
-    .partner__name {
-      font-family: var(--f-serif);
-      font-size: 1.1rem;
-      margin-bottom: 0.25rem;
-    }
-    .partner__context {
-      font-size: 0.85rem;
-      color: var(--c-text-muted);
-    }
-
-    /* Contact */
-    .contact__grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--s-6);
-    }
-    .contact__info h3 { margin-bottom: var(--s-3); }
-    .contact__links {
-      list-style: none;
-      margin-top: var(--s-4);
-    }
-    .contact__links li {
-      padding: 0.75rem 0;
-      border-bottom: 1px solid var(--c-line);
-    }
-    .contact__links li:last-child { border-bottom: none; }
-    .contact__links a {
-      display: inline-flex;
-      align-items: center;
-      gap: var(--s-2);
-      color: var(--c-text-muted);
-      transition: color var(--dur) var(--ease);
-    }
-    .contact__links a:hover { color: var(--c-accent-soft); }
-
-    @media (max-width: 860px) {
-      .contact__grid { grid-template-columns: 1fr; }
-    }
-
-    /* CTA */
-    .cta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: var(--s-5);
-      flex-wrap: wrap;
-    }
-    .cta__copy h2 { margin: 0; max-width: 22ch; }
-
-    /* Footer */
-    .footer {
-      padding: var(--s-6) 0 var(--s-4);
-      border-top: 1px solid var(--c-line);
-      margin-top: var(--s-7);
-    }
-    .footer__inner {
-      display: flex;
-      justify-content: space-between;
-      gap: var(--s-5);
-      flex-wrap: wrap;
-    }
-    .footer__mark {
-      font-size: 1.5rem;
-      color: var(--c-accent);
-      margin-bottom: var(--s-2);
-    }
-    .footer__tag {
-      font-family: var(--f-serif);
-      font-size: 1.25rem;
-      margin-bottom: 0.25rem;
-      color: var(--c-text);
-    }
-    .footer__meta {
-      font-size: 0.85rem;
-      color: var(--c-text-dim);
-    }
-    .footer__links {
-      display: flex;
-      gap: 1.5rem;
-      align-items: flex-start;
-    }
-    .footer__links a {
-      font-size: 0.9rem;
-      color: var(--c-text-muted);
-      transition: color var(--dur) var(--ease);
-    }
-    .footer__links a:hover { color: var(--c-accent-soft); }
-    .footer__bottom {
-      display: flex;
-      justify-content: space-between;
-      padding-top: var(--s-3);
-      margin-top: var(--s-5);
-      font-size: 0.8rem;
-      color: var(--c-text-dim);
-    }
-
-    /* Skip link */
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-      top: 1rem;
-      background: var(--c-accent-deep);
-      color: #fff;
-      padding: 0.5rem 0.75rem;
-      border-radius: var(--radius);
-      z-index: 100;
-    }
-    .skip-link:focus { left: 1rem; }
-  </style>
+  <title>Moses Alembi | Communications, Creative Media & Technology</title>
+  <meta name="description" content="Moses Alembi is a communications and IT professional working across digital communications, creative media, software and digital transformation in Kenya.">
+  <meta name="theme-color" content="#ee8683">
+  <link rel="canonical" href="https://moses-alembi.github.io/mosesalembiinc.github.io/">
+  <meta property="og:title" content="Moses Alembi | Communications, Creative Media &amp; Technology">
+  <meta property="og:description" content="Communications, creative media and digital technology for health and development work.">
+  <meta property="og:type" content="website">
 </head>
 <body>
-  <a class="skip-link" href="#home">Skip to content</a>
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const nav=document.querySelector('.nav'), toggle=document.querySelector('.nav__toggle');
-      toggle.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu');});
-      document.querySelectorAll('.nav__link,.nav__cta').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('is-open');toggle.setAttribute('aria-expanded','false');}));
-      const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');reveal.unobserve(e.target);}}),{threshold:.12});
-      document.querySelectorAll('.reveal').forEach(el=>reveal.observe(el));
-      const spy=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.nav__link').forEach(a=>a.classList.toggle('is-active',a.hash==='#'+e.target.id));}),{rootMargin:'-30% 0px -60% 0px'});
-      document.querySelectorAll('main section[id]').forEach(el=>spy.observe(el));
-    });
-  </script>
 
-  <header class="nav">
-    <div class="container nav__inner">
-      <a class="nav__brand" href="#home">
-        <span class="nav__mark">◆</span>
-        <span class="nav__name">Moses Alembi</span>
-      </a>
+  <nav class="navbar navbar-expand-md  sticky  fixed-top r-nav">
+    <div class="container">
 
-      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+      <a class="navbar-brand animated fadeInLeft" href="#">Moses Alembi</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarId" aria-controls="navbarId" aria-expanded="false" aria-label="Toggle navigation">
+        <span><i class="fas fa-bars hamburger"></i></span>
       </button>
 
-      <nav class="nav__menu" aria-label="Primary">
-        <ul>
-          <li><a class="nav__link is-active" href="#home">Home</a></li>
-          <li><a class="nav__link" href="#about">About</a></li>
-          <li><a class="nav__link" href="#communications">Communications</a></li>
-          <li><a class="nav__link" href="#creative">Creative Studio</a></li>
-          <li><a class="nav__link" href="#technology">Technology</a></li>
-          <li><a class="nav__link" href="#projects">Projects</a></li>
-          <li><a class="nav__link" href="#partnerships">Partnerships</a></li>
-          <li><a class="nav__link" href="#contact">Contact</a></li>
+      <div class="collapse navbar-collapse" id="navbarId">
+                <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#communications">Communications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#creative">Creative</a></li>
+          <li class="nav-item"><a class="nav-link" href="#technology">Technology</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#partnerships">Partners</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="#work">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
-        <a class="btn btn--primary nav__cta" href="#contact">
-          Get in touch <span class="arrow">→</span>
-        </a>
-      </nav>
+      </div>
+    </div>
+
+  </nav>
+
+  <main id="main">
+  <header id="home">
+    <div class="container-fluid header-content">
+      <div class="row">
+        <div class="col">
+                    <div class="content-box text-center animated fadeInUp">
+            <p class="hero-kicker">Communications and IT Officer · Kenya</p>
+            <h1>Communications.<br><span>Creativity.</span><br>Technology.</h1>
+            <p class="hero-intro">I bring together strategic communications, creative storytelling and digital technology to help organisations communicate effectively, strengthen their digital presence and deliver meaningful experiences.</p>
+            <a href="#work" class="btn">VIEW SELECTED WORK</a>
+            <a href="https://drive.google.com/file/d/1_1BzlTmCK4g2F5y2nk4avXqRespHZ2QZ/view?usp=sharing" target="_blank" rel="noopener" class="btn cv-link">DOWNLOAD CV</a>
+          </div>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main id="main">
-    <!-- HOME -->
-    <section id="home" class="hero">
-      <div class="container hero__grid">
-        <div class="hero__copy">
-          <span class="eyebrow">Portfolio · Kenya</span>
-          <h1 class="hero__title">
-            Communications.<br>
-            <em>Creativity.</em><br>
-            Technology.
-          </h1>
-          <p class="hero__lede">
-            I build digital experiences, lead institutional communications and develop
-            technology-driven solutions that help organisations communicate, connect
-            and operate more effectively.
-          </p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#projects">
-              View selected work <span class="arrow">→</span>
-            </a>
-            <a class="btn" href="https://drive.google.com/file/d/1_1BzlTmCK4g2F5y2nk4avXqRespHZ2QZ/view?usp=sharing" target="_blank" rel="noopener">
-              Download CV <span class="arrow">↓</span>
-            </a>
-          </div>
-        </div>
-
-        <aside class="hero__meta">
-          <dl>
-            <div>
-              <dt>Currently</dt>
-              <dd>Communications and IT Officer</dd>
-            </div>
-            <div>
-              <dt>Organisation</dt>
-              <dd>Respiratory Society of Kenya (ReSoK)</dd>
-            </div>
-            <div>
-              <dt>Based in</dt>
-              <dd>Kenya</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="eyebrow">About</span>
-          <h2>Multidisciplinary professional at the intersection of communications, creativity and technology.</h2>
-        </header>
-
-        <div class="about__grid reveal">
-          <div class="about__content">
-            <h3>Professional background</h3>
-            <p>
-              As Communications and IT Officer at the Respiratory Society of Kenya (ReSoK), I independently lead and execute the organisation's communications and ICT functions. My role spans digital communications strategy, creative production, software development, and conference technology delivery.
-            </p>
-            <p>
-              I have built and maintain ReSoK's entire digital ecosystem — from the public website to internal administrative systems, membership platforms, and conference infrastructure. This work combines strategic communications thinking with hands-on technical execution.
-            </p>
-
-            <h3>Professional approach</h3>
-            <p>
-              I believe effective communications and technology work requires both strategic thinking and practical execution. My approach is to understand organisational goals, design coherent systems and narratives, and deliver high-quality work that serves those objectives.
-            </p>
-            <p>
-              I am particularly interested in work that strengthens institutional capacity, supports health communication, and leverages technology to improve how organisations operate and communicate.
-            </p>
-          </div>
-
-          <div class="about__content">
-            <h3>Core competencies</h3>
-            <ul>
-              <li>Digital communications strategy and execution</li>
-              <li>Social media management and audience engagement</li>
-              <li>Graphic design and visual communication</li>
-              <li>Event branding and conference production</li>
-              <li>Video editing and multimedia production</li>
-              <li>Website and web application development</li>
-              <li>Software architecture and system design</li>
-              <li>Database design and API development</li>
-              <li>ICT infrastructure and operations</li>
-              <li>Cybersecurity and access management</li>
-              <li>Conference technology and hybrid event delivery</li>
-              <li>Project coordination and stakeholder engagement</li>
-            </ul>
-
-            <h3>Career interests</h3>
-            <p>
-              I am interested in roles that combine communications leadership with digital transformation — particularly in health, development, and institutional contexts where technology can strengthen organisational effectiveness and public impact.
-            </p>
-          </div>
+  <!-- About Section -->
+  <section class="about r-p" id="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-4"><div class="profile-mark" aria-hidden="true">MA</div></div>
+        <div class="col-lg-8 way-fade-up">
+          <h2>About Me</h2>
+          <h4>Moses Alembi <span class="accent-text">Communications · Creativity · Technology</span></h4>
+          <p>I am a multidisciplinary communications and technology professional based in Kenya. At the Respiratory Society of Kenya (ReSoK), I lead communications and IT work that spans institutional storytelling, digital media, creative production, web development and practical technology delivery.</p>
+          <p>My work connects strategy with implementation: shaping clear messages, producing useful content, maintaining digital platforms and coordinating the technology that supports events and organisational operations. I work collaboratively with programme, clinical and partner teams, and distinguish my own contribution from the wider team's work.</p>
+          <div class="about-philosophy"><h3>How I work</h3><p>I start with the audience and the organisational need, then select the right mix of message, medium and technology. I value accuracy, accessibility, thoughtful collaboration and reliable follow-through.</p></div>
+          <p><strong>Professional interests:</strong> health communications, institutional storytelling, digital transformation, technology for development, software, digital media and emerging technologies.</p>
+          <div class="r-icon"><ul class="list-inline">
+            <li class="list-inline-item"><a href="https://github.com/Moses-Alembi" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+            <li class="list-inline-item"><a href="https://www.facebook.com/profile.php?id=100088572258466" aria-label="Facebook"><i class="fab fa-facebook"></i></a></li>
+            <li class="list-inline-item"><a href="https://www.instagram.com/baby_moses/" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+          </ul></div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CAPABILITIES -->
-    <section class="section section--soft">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="eyebrow">Core capabilities</span>
-          <h2>Three disciplines, one practice.</h2>
-          <p>My work sits at the intersection of communications, creative production and software — each reinforcing the others.</p>
-        </header>
-
-        <div class="cap-grid">
-          <article class="cap reveal">
-            <div class="cap__num">01</div>
-            <h3 class="cap__title">Digital Communications & Strategy</h3>
-            <p class="cap__summary">Institutional storytelling, audience engagement and campaign delivery across owned and social channels.</p>
-            <ul class="cap__list">
-              <li>Digital communications strategy</li>
-              <li>Social media management (Facebook, Instagram, LinkedIn, X)</li>
-              <li>Newsletters and institutional announcements</li>
-              <li>Health communication and campaign design</li>
-              <li>Website content and brand stewardship</li>
-            </ul>
-            <a class="cap__link" href="#communications">
-              Explore <span class="arrow">→</span>
-            </a>
-          </article>
-
-          <article class="cap reveal">
-            <div class="cap__num">02</div>
-            <h3 class="cap__title">Creative Studio & Multimedia</h3>
-            <p class="cap__summary">Visual identity, event branding, editorial design and post-production for conferences, workshops and campaigns.</p>
-            <ul class="cap__list">
-              <li>Event and conference branding</li>
-              <li>Posters, banners, infographics</li>
-              <li>Presentation and slide design</li>
-              <li>Video editing and production coordination</li>
-              <li>Photography coordination and documentation</li>
-            </ul>
-            <a class="cap__link" href="#creative">
-              Explore <span class="arrow">→</span>
-            </a>
-          </article>
-
-          <article class="cap reveal">
-            <div class="cap__num">03</div>
-            <h3 class="cap__title">Software & Digital Transformation</h3>
-            <p class="cap__summary">Architecture, development and operation of internal systems, membership platforms and conference infrastructure.</p>
-            <ul class="cap__list">
-              <li>Website and web application development</li>
-              <li>Membership, registration and abstract systems</li>
-              <li>Internal admin suites and staff portals</li>
-              <li>ICT infrastructure, security and operations</li>
-              <li>Conference technology and hybrid event delivery</li>
-            </ul>
-            <a class="cap__link" href="#technology">
-              Explore <span class="arrow">→</span>
-            </a>
-          </article>
+  <section class="experience r-p bg-sec" id="experience">
+    <div class="container"><div class="section-heading way-fade-up"><p class="section-kicker">Professional experience</p><h2>Communications and IT Officer</h2><p>Respiratory Society of Kenya (ReSoK) · March 2024–Present · Kenya</p></div>
+      <div class="row"><div class="col-lg-4"><div class="role-card"><h3>Role</h3><p>Lead the organisation’s Communications and IT functions, balancing planning, delivery and ongoing digital operations.</p></div></div><div class="col-lg-8">
+        <div class="responsibility-grid">
+          <article><h3>Strategic communications</h3><p>Communications planning, institutional updates, editorial calendars, social media, newsletters, email announcements, website content, campaigns, audience engagement and performance monitoring.</p></article>
+          <article><h3>Creative and multimedia</h3><p>Visual communication, graphic design, conference identity applications, social content, presentations, video editing and coordination of event documentation.</p></article>
+          <article><h3>IT and digital operations</h3><p>Website and software development, internal systems, databases, integrations, access controls, deployment, hosting, maintenance, backups, security practices, helpdesk support and technology coordination.</p></article>
+          <article><h3>Conference and programme support</h3><p>Digital event information, delegate-facing communications, registration workflows, webinar support and technical coordination for conferences, workshops and training activities.</p></article>
         </div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="services r-p" id="communications">
+    <div class="container">
+      <div class="section-heading text-center way-fade-up"><p class="section-kicker">Communications portfolio</p><h2>Make the work clear, useful and human.</h2><p>Selected public-facing examples from ReSoK communications work. The links show organisational outputs; my role covered content planning, writing, production and digital distribution as assigned.</p></div>
+      <div class="row work-sample-grid">
+        <div class="col-lg-4 col-md-6"><article class="sample-card"><span class="sample-type">Conference communications · 2026</span><h3>KISLHC 2026 digital information</h3><p>Conference theme, programme, dates, venue and delegate information presented through ReSoK’s conference site.</p><a href="https://www.resok.org/kislhc/" target="_blank" rel="noopener">View official conference site <span aria-hidden="true">↗</span></a></article></div>
+        <div class="col-lg-4 col-md-6"><article class="sample-card"><span class="sample-type">Event communications · 2025</span><h3>TB &amp; Lung Health Symposium</h3><p>Public event information and editorial coverage for a symposium on TB, post-TB lung disease and integrated respiratory care.</p><a href="https://www.resok.org/conferences/" target="_blank" rel="noopener">Read ReSoK conference coverage <span aria-hidden="true">↗</span></a></article></div>
+        <div class="col-lg-4 col-md-6"><article class="sample-card"><span class="sample-type">Training updates · 2026</span><h3>Respiratory skills workshops</h3><p>Workshop pages explain activities, locations and learning focus for clinicians and participants.</p><a href="https://www.resok.org/workshops-and-training" target="_blank" rel="noopener">Browse workshop updates <span aria-hidden="true">↗</span></a></article></div>
+        <div class="col-lg-4 col-md-6"><article class="sample-card"><span class="sample-type">Health information</span><h3>Asthma education</h3><p>Clear digital communication helps clinicians and communities reach respiratory health information and learning resources.</p><a href="https://www.resok.org/" target="_blank" rel="noopener">Explore ReSoK public resources <span aria-hidden="true">↗</span></a></article></div>
+        <div class="col-lg-4 col-md-6"><article class="sample-card"><span class="sample-type">Editorial and institutional updates</span><h3>News, newsletters and announcements</h3><p>Content planning and publishing support across programme updates, stakeholder messages and event communications.</p><a href="https://www.resok.org/" target="_blank" rel="noopener">Visit ReSoK <span aria-hidden="true">↗</span></a></article></div>
+        <div class="col-lg-4 col-md-6"><article class="sample-card"><span class="sample-type">Campaigns</span><h3>Respiratory health awareness</h3><p>Digital content supports awareness and event engagement across asthma, COPD, lung cancer and broader lung health topics, including public asthma updates and lung cancer awareness.</p><a href="https://www.resok.org/conferences/" target="_blank" rel="noopener">Explore public campaign context <span aria-hidden="true">↗</span></a></article></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- COMMUNICATIONS -->
-    <section id="communications" class="section">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="eyebrow">Communications</span>
-          <h2>Digital communications and institutional storytelling.</h2>
-          <p>Strategy, content, and audience engagement across channels — building ReSoK's digital presence and supporting health communication initiatives.</p>
-        </header>
-
-        <div class="comm-grid reveal">
-          <div class="comm-item">
-            <h3>Social media management</h3>
-            <p>Content planning, creation, publishing and analytics across Facebook, Instagram, LinkedIn and X. Building institutional voice and engaging professional audiences.</p>
-          </div>
-
-          <div class="comm-item">
-            <h3>Digital communications strategy</h3>
-            <p>Developing coherent communications approaches that align with organisational objectives, support programme goals, and strengthen institutional positioning.</p>
-          </div>
-
-          <div class="comm-item">
-            <h3>Newsletters and announcements</h3>
-            <p>Designing and distributing institutional newsletters, member communications, and organisational announcements that inform and engage stakeholders.</p>
-          </div>
-
-          <div class="comm-item">
-            <h3>Health communication campaigns</h3>
-            <p>Supporting public health messaging, disease awareness campaigns, and health education content in collaboration with programme teams and partners.</p>
-          </div>
-
-          <div class="comm-item">
-            <h3>Website content management</h3>
-            <p>Managing ReSoK's public website — content updates, institutional information, event pages, and ensuring accurate, accessible public-facing information.</p>
-          </div>
-
-          <div class="comm-item">
-            <h3>Brand stewardship</h3>
-            <p>Maintaining consistent visual identity, tone of voice, and brand standards across all communications touchpoints and materials.</p>
-          </div>
-        </div>
+  <section class="creative-section bg-sec r-p" id="creative">
+    <div class="container"><div class="section-heading text-center"><p class="section-kicker">Creative studio</p><h2>Design that carries the message.</h2><p>My creative practice spans conference branding, social content, posters, banners, infographics, presentations and multimedia. The selected projects below show how the visual work served the event and its audience.</p></div>
+      <div class="creative-categories">
+        <article><span>01</span><h3>Conference branding</h3><p>Visual identity applications and event communication materials.</p></article>
+        <article><span>02</span><h3>Posters and banners</h3><p>Promotional layouts for events, programmes and campaigns.</p></article>
+        <article><span>03</span><h3>Social media creative</h3><p>Channel-ready graphics and content for digital campaigns.</p></article>
+        <article><span>04</span><h3>Infographics</h3><p>Information-led visual content for health and institutional communication.</p></article>
+        <article><span>05</span><h3>Presentation design</h3><p>Slide systems and visual support for meetings and conferences.</p></article>
+        <article><span>06</span><h3>Video and multimedia</h3><p>Editing, post-production and coordination of event documentation.</p></article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CREATIVE STUDIO -->
-    <section id="creative" class="section section--soft">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="eyebrow">Creative Studio</span>
-          <h2>Visual communication and multimedia production.</h2>
-          <p>Graphic design, event branding, and multimedia production for conferences, workshops, campaigns, and institutional communications.</p>
-        </header>
-
-        <div class="gallery-filters reveal">
-          <button class="filter-btn is-active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="branding">Event Branding</button>
-          <button class="filter-btn" data-filter="posters">Posters & Banners</button>
-          <button class="filter-btn" data-filter="infographics">Infographics</button>
-          <button class="filter-btn" data-filter="presentations">Presentations</button>
-          <button class="filter-btn" data-filter="video">Video</button>
-        </div>
-
-        <div class="gallery-grid reveal">
-          <div class="gallery-item" data-category="branding">
-            <div class="gallery-placeholder">KISLHC</div>
-            <div class="gallery-item__overlay">
-              <div class="gallery-item__title">KISLHC 2026 Conference Branding</div>
-            </div>
-          </div>
-
-          <div class="gallery-item" data-category="posters">
-            <div class="gallery-placeholder">TB</div>
-            <div class="gallery-item__overlay">
-              <div class="gallery-item__title">TB and Lung Health Symposium Poster</div>
-            </div>
-          </div>
-
-          <div class="gallery-item" data-category="infographics">
-            <div class="gallery-placeholder">INFO</div>
-            <div class="gallery-item__overlay">
-              <div class="gallery-item__title">Health Communication Infographic</div>
-            </div>
-          </div>
-
-          <div class="gallery-item" data-category="branding">
-            <div class="gallery-placeholder">BRONCH</div>
-            <div class="gallery-item__overlay">
-              <div class="gallery-item__title">Bronchoscopy Workshop Branding</div>
-            </div>
-          </div>
-
-          <div class="gallery-item" data-category="presentations">
-            <div class="gallery-placeholder">SLIDES</div>
-            <div class="gallery-item__overlay">
-              <div class="gallery-item__title">Conference Presentation Design</div>
-            </div>
-          </div>
-
-          <div class="gallery-item" data-category="posters">
-            <div class="gallery-placeholder">SYMPOSIUM</div>
-            <div class="gallery-item__overlay">
-              <div class="gallery-item__title">Joseph Aluoch Symposium Materials</div>
-            </div>
-          </div>
-
-          <div class="gallery-item" data-category="video">
-            <div class="gallery-placeholder">VIDEO</div>
-            <div class="gallery-item__overlay">
-              <div class="gallery-item__title">Conference Video Production</div>
-            </div>
-          </div>
-
-          <div class="gallery-item" data-category="infographics">
-            <div class="gallery-placeholder">DATA</div>
-            <div class="gallery-item__overlay">
-              <div class="gallery-item__title">Programme Data Visualization</div>
-            </div>
-          </div>
-        </div>
-
-        <p style="margin-top: var(--s-5); font-size: 0.9rem; color: var(--c-text-dim);">
-          Portfolio materials will be added progressively. Placeholder items above represent the types of work included in this capability area.
-        </p>
+      <div class="creative-samples">
+        <article class="creative-sample"><small>Conference branding · 2026</small><h3>KISLHC 2026</h3><p><strong>Context:</strong> ReSoK’s four-day scientific lung health conference.</p><p><strong>My contribution:</strong> Applied conference branding to digital promotions, website content and participant communications.</p></article>
+        <article class="creative-sample"><small>Event posters and banners · 2024</small><h3>Joseph Aluoch Lung Health Symposium</h3><p><strong>Context:</strong> ReSoK symposium themed “Redefining Lung Health in Kenya.”</p><p><strong>My contribution:</strong> Supported event promotion, visual communication and delegate information.</p></article>
+        <article class="creative-sample"><small>Social media and institutional content · 2025</small><h3>TB &amp; Lung Health Symposium</h3><p><strong>Context:</strong> A two-day multidisciplinary symposium at The Nairobi Hospital.</p><p><strong>My contribution:</strong> Supported digital promotion, public information and event communications.</p></article>
+        <article class="creative-sample"><small>Workshop communications · 2026</small><h3>Respiratory skills workshops</h3><p><strong>Context:</strong> ReSoK training across bronchoscopy, pleural care, EBUS and related skills.</p><p><strong>My contribution:</strong> Supported promotional communication, visual applications and participant updates.</p></article>
       </div>
-    </section>
+  <section class="hire r-p" id="hire"><div class="container text-center"><div class="way-fade-left"><p class="section-kicker">Digital solutions</p><h2>Technology for everyday organisational work.</h2><p class="tech-intro">I develop and maintain practical digital systems alongside the ICT operations that keep them useful.</p><a href="#technology" class="btn r-btn">EXPLORE DIGITAL WORK</a></div></div></section>
 
-    <!-- TECHNOLOGY -->
-    <section id="technology" class="section">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="eyebrow">Technology</span>
-          <h2>Software development and digital transformation.</h2>
-          <p>Building and maintaining ReSoK's digital ecosystem — from public websites to internal administrative systems, membership platforms, and conference infrastructure.</p>
-        </header>
+  <section class="work r-p" id="work"><div class="container"><div class="section-heading text-center"><p class="section-kicker">Selected projects</p><h2>Six case studies from health communications and technology.</h2><p>Project context and public references are included where available. No attendance or performance figures are claimed.</p></div>
+    <nav class="case-index" aria-label="Case study links"><a href="#case-resok">Digital transformation</a><a href="#case-kislhc">KISLHC 2026</a><a href="#case-joseph">Joseph Aluoch Symposium</a><a href="#case-tb">TB &amp; Lung Health Symposium</a><a href="#case-training">Clinical workshops</a><a href="#case-campaigns">Healthcare campaigns</a></nav>
+    <details class="case-study" id="case-resok"><summary><span class="case-number">01</span><span><small>Technology · Digital transformation</small><strong>Building a Digital Ecosystem for the Respiratory Society of Kenya</strong></span></summary><div class="case-content"><p class="case-lead">A phased digital transformation programme supporting public communication, membership, events and internal operations.</p><dl class="case-meta"><div><dt>Organisation</dt><dd>Respiratory Society of Kenya (ReSoK)</dd></div><div><dt>Period</dt><dd>Development began August 2026; ongoing</dd></div><div><dt>Delivery</dt><dd>Phased implementation and rollout</dd></div></dl><h3>Context and need</h3><p>ReSoK needed a connected digital foundation for its public presence, membership services, conference programme and staff workflows. Work moved forward in phases so operational modules could be maintained and extended as organisational needs evolved.</p><h3>My role and contribution</h3><p>I have been involved in designing, developing, deploying and maintaining the digital ecosystem, alongside leading organisational IT operations. My work spans web interfaces, application logic, database-backed workflows, access management, integrations, deployment, security practices and ongoing technical support.</p><h3>Systems and release status</h3><div class="status-grid"><article><b class="status-live">Live</b><p>Public institutional website and core digital presence.</p></article><article><b class="status-rollout">Active rollout</b><p>Admin Suite, Staff Portal, membership, conference and registration workflows, abstract management, events and CPD, and helpdesk. Modules are released in phases; some are operational while others remain in rollout.</p></article><article><b class="status-build">Under development</b><p>Additional internal workflows and learning-related capabilities as requirements are prioritised.</p></article><article><b class="status-planned">Planned</b><p>Virtual Academy and future learning modules.</p></article></div><h3>Digital ecosystem</h3><div class="ecosystem" role="img" aria-label="ReSoK public website connects to staff and administrative systems, membership, conference and abstract workflows, helpdesk, and ICT operations; a virtual academy is planned."><div class="ecosystem-hub">ReSoK digital ecosystem</div><div class="ecosystem-grid"><span>Public website <b>Live</b></span><span>Admin Suite <b>Phased release</b></span><span>Staff Portal <b>Phased release</b></span><span>Membership <b>Phased release</b></span><span>Conference &amp; registration <b>Phased release</b></span><span>Abstract management <b>Phased release</b></span><span>Helpdesk &amp; ticketing <b>Phased release</b></span><span>ICT operations <b>Ongoing</b></span><span>Virtual Academy <b>Planned</b></span></div></div><h3>Implementation and value</h3><p>Rather than treating each service as an isolated website, the work establishes reusable digital workflows that can support staff, members and event participants. Modules are maintained in active use where released and extended through a controlled rollout.</p><p><a href="https://www.resok.org/" target="_blank" rel="noopener">Visit ReSoK’s public website ↗</a></p></div></details>
+    <details class="case-study" id="case-kislhc" open><summary><span class="case-number">02</span><span><small>Conference · Communications · Digital delivery</small><strong>Digital Communications and Technology for KISLHC 2026</strong></span></summary><div class="case-content"><p class="case-lead">Communications and digital support for ReSoK’s four-day scientific lung health conference in Diani.</p><dl class="case-meta"><div><dt>Organiser</dt><dd>ReSoK and the KISLHC organising committees</dd></div><div><dt>Dates</dt><dd>5–8 August 2026</dd></div><div><dt>Venue</dt><dd>Diani Reef Beach Hotel, Kwale County</dd></div></dl><h3>Conference background</h3><p>KISLHC 2026 brought clinicians, researchers, public-health practitioners, policymakers, partners and communities together under the theme “From Detection to Recovery: Integrated Pathways &amp; Patient-Centered Innovations in Lung Health.” The programme combined pre-conference workshops, plenaries, symposia, oral presentations and e-posters.</p><h3>My role</h3><p>As ReSoK’s Communications and IT Officer, I supported the communication and digital workstream around the conference, coordinating with programme and organising teams.</p><h3>Communications and creative delivery</h3><ul><li>Planned and delivered conference announcements and digital promotional content.</li><li>Prepared and maintained website information, programme updates and delegate-facing messages.</li><li>Applied the conference identity across campaign and event communication materials.</li><li>Supported newsletters, email communication and social-channel distribution.</li><li>Coordinated event documentation and post-event communication with relevant teams.</li></ul><h3>Digital and event technology</h3><p>My contribution included support for conference web information, digital participant communications and event technology coordination. Clinical teaching and scientific content were delivered by faculty and committees. Technology coordination supported the digital participant experience alongside the conference team.</p><h3>Deliverables and outcomes</h3><p>Public conference website and scientific programme, a four-day schedule with pre-conference workshops, conference communications and creative materials, and post-event information. The conference took place on the published dates; no attendance, reach or engagement metrics are claimed.</p><div class="public-evidence"><a href="https://www.resok.org/kislhc/" target="_blank" rel="noopener">Conference website</a><a href="https://www.resok.org/kislhc/assets/pdfs/7th%20KISLHC%202026%20-%20Program%20at%20a%20Glance%20-%20July-2026%20-%2015-07-2026.pdf" target="_blank" rel="noopener">Programme at a glance</a><a href="https://www.resok.org/kislhc/index" target="_blank" rel="noopener">Conference information and FAQs</a></div></div></details>
+    <details class="case-study" id="case-joseph"><summary><span class="case-number">03</span><span><small>Symposium · Event communications</small><strong>Joseph Aluoch Lung Health Symposium 2024</strong></span></summary><div class="case-content"><p class="case-lead">Communications and creative support for a ReSoK lung health symposium focused on redefining lung health in Kenya.</p><dl class="case-meta"><div><dt>Dates</dt><dd>30–31 October 2024</dd></div><div><dt>Venue</dt><dd>The Nairobi Hospital Convention Centre, Nairobi</dd></div><div><dt>Theme</dt><dd>Redefining Lung Health in Kenya</dd></div></dl><h3>Context and approach</h3><p>The symposium’s public campaign used the message “Yes! We can end TB in Kenya.” Communication work connected the event theme, audience, programme and registration details across promotional and delegate-facing materials.</p><h3>My contribution</h3><p>I supported event communications, digital promotion, visual communication and information updates as part of ReSoK’s communications and IT work. The clinical programme and partner relationships were led by the relevant organisers and subject-matter teams.</p><h3>Public evidence</h3><p>The published event notice documents the dates, venue, theme, registration information and participating institutions.</p><p><a href="https://nltp.co.ke/wp-content/uploads/2024/08/TiBa-Newsletter-Edition-14_Final.pdf#page=2" target="_blank" rel="noopener">View the symposium notice in the NLTP newsletter ↗</a></p></div></details>
+    <details class="case-study" id="case-tb"><summary><span class="case-number">04</span><span><small>Public health · Conference communications</small><strong>TB &amp; Lung Health Symposium 2025</strong></span></summary><div class="case-content"><p class="case-lead">Institutional communications and digital support around a multidisciplinary symposium on tuberculosis and respiratory health.</p><dl class="case-meta"><div><dt>Dates</dt><dd>29–30 September 2025</dd></div><div><dt>Venue</dt><dd>The Nairobi Hospital</dd></div><div><dt>Organiser</dt><dd>ReSoK with institutional collaborators</dd></div></dl><h3>Context</h3><p>The symposium brought together researchers, clinicians, policymakers, programme implementers, partners and survivors. The programme connected TB prevention and diagnosis with post-TB lung disease, pulmonary rehabilitation, chronic lung health, interventional pulmonology and technology.</p><h3>My contribution</h3><p>I supported event communications and digital promotion, preparation of public information, creative communication and participant-facing updates within the ReSoK team. The scientific content and clinical discussions were owned by the programme and faculty teams.</p><h3>Deliverables and outcomes</h3><p>Public-facing symposium information and communications supported a two-day convening. No attendance or campaign-performance figures are stated.</p><p><a href="https://www.resok.org/conferences/" target="_blank" rel="noopener">Read ReSoK’s symposium coverage ↗</a></p></div></details>
+    <details class="case-study" id="case-training"><summary><span class="case-number">05</span><span><small>Training · Event technology · Communications</small><strong>Bronchoscopy and Pleural Training Workshops</strong></span></summary><div class="case-content"><p class="case-lead">Communications and event support for specialist respiratory training delivered by clinical teams through ReSoK programmes.</p><h3>Programme context</h3><p>ReSoK’s public training programme includes bronchoscopy, EBUS, pleural procedures, thoracoscopy, VATS, spirometry and simulation-based learning. Published activities include camps in Kakamega and Meru, workshops at Kenyatta National Hospital, and specialist training at Coast General Teaching and Referral Hospital in Mombasa.</p><h3>My contribution</h3><p>I supported workshop communications, event branding and promotional information, participant updates and digital or technical coordination as assigned. Medical instruction, procedures and clinical outcomes belong to the clinicians and host institutions.</p><h3>Collaboration and evidence</h3><p>ReSoK identifies AstraZeneca support for its recent clinical workshops and camps. Official ReSoK training pages document these activities and locations. This case focuses on communications, creative support and digital coordination, separate from the clinical instruction delivered by medical teams.</p><div class="public-evidence"><a href="https://www.resok.org/workshops-and-training" target="_blank" rel="noopener">ReSoK workshops and training</a><a href="https://www.resok.org/workshop.php?w=interventional-pulmonology-cgtrh" target="_blank" rel="noopener">Mombasa advanced bronchoscopy workshop</a><a href="https://www.resok.org/workshop.php?w=pleuroscopy-camp" target="_blank" rel="noopener">Pleuroscopy camp</a></div></div></details>
+    <details class="case-study" id="case-campaigns"><summary><span class="case-number">06</span><span><small>Health communications · Digital content</small><strong>Healthcare Campaigns and Digital Content</strong></span></summary><div class="case-content"><p class="case-lead">Clear health communication supports professional learning, public awareness and access to trusted respiratory information.</p><h3>Work areas</h3><p>My communications work has included digital content and campaign support for asthma, COPD, TB, lung cancer and broader respiratory health, alongside institutional announcements, event promotions, newsletters and editorial updates.</p><h3>My contribution</h3><p>Content planning, drafting and editing, adaptation for digital channels, creative coordination, publishing and audience communication. Clinical advice and claims are reviewed by the relevant clinical or programme teams.</p><h3>Public examples</h3><div class="public-evidence"><a href="https://www.resok.org/" target="_blank" rel="noopener">ReSoK news and health information</a><a href="https://www.resok.org/workshops-and-training" target="_blank" rel="noopener">Workshop and awareness updates</a><a href="https://www.resok.org/conferences/" target="_blank" rel="noopener">Conference and symposium stories</a></div></div></details>
+  </div></section>
 
-        <div class="tech-grid reveal">
-          <div class="tech-item">
-            <h3>Web development</h3>
-            <ul>
-              <li>Public website design and development</li>
-              <li>Conference and event websites</li>
-              <li>Frontend and backend development</li>
-              <li>Responsive design and accessibility</li>
-              <li>Content management systems</li>
-            </ul>
-          </div>
 
-          <div class="tech-item">
-            <h3>Internal systems</h3>
-            <ul>
-              <li>Admin suite and staff portal</li>
-              <li>Membership management platform</li>
-              <li>Conference registration systems</li>
-              <li>Abstract submission and review</li>
-              <li>Helpdesk and ticketing</li>
-            </ul>
-          </div>
 
-          <div class="tech-item">
-            <h3>Software architecture</h3>
-            <ul>
-              <li>System design and architecture</li>
-              <li>Database design and management</li>
-              <li>API development and integrations</li>
-              <li>Authentication and access control</li>
-              <li>Online payment integrations</li>
-            </ul>
-          </div>
-
-          <div class="tech-item">
-            <h3>ICT operations</h3>
-            <ul>
-              <li>Domain, hosting and server administration</li>
-              <li>SSL, backups and recovery</li>
-              <li>Website security and performance</li>
-              <li>Cybersecurity and access management</li>
-              <li>Computer and network administration</li>
-            </ul>
-          </div>
-
-          <div class="tech-item">
-            <h3>Conference technology</h3>
-            <ul>
-              <li>Online registration platforms</li>
-              <li>Delegate management systems</li>
-              <li>On-site ICT coordination</li>
-              <li>Audiovisual and presentation technology</li>
-              <li>Webinars and hybrid event support</li>
-            </ul>
-          </div>
-
-          <div class="tech-item">
-            <h3>Infrastructure</h3>
-            <ul>
-              <li>Internet connectivity and troubleshooting</li>
-              <li>Hardware and software management</li>
-              <li>ICT procurement and vendor coordination</li>
-              <li>Staff accounts and permissions</li>
-              <li>ICT policies and technical support</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section section--soft">
-      <div class="container">
-        <header class="section__head reveal">
-          <span class="eyebrow">Projects & Case Studies</span>
-          <h2>Selected work and detailed case studies.</h2>
-          <p>In-depth look at key projects demonstrating communications, creative, and technology capabilities.</p>
-        </header>
-
-        <div class="projects-grid reveal">
-          <a class="pcard" href="#case-resok">
-            <div class="pcard__media">
-              <div class="pcard__placeholder">Re</div>
-            </div>
-            <div class="pcard__body">
-              <div class="pcard__meta">
-                <span class="status status--ongoing">ongoing</span>
-                <span class="pcard__cat">technology</span>
-              </div>
-              <h3 class="pcard__title">ReSoK Digital Transformation & Enterprise Systems</h3>
-              <p class="pcard__summary">Independently architected, built and deployed ReSoK's internal digital ecosystem — public website, admin suite, membership platform, conference systems and staff portal.</p>
-              <div class="pcard__foot">
-                <span>View case study <span class="arrow">→</span></span>
-              </div>
-            </div>
-          </a>
-
-          <a class="pcard" href="#case-kislhc">
-            <div class="pcard__media">
-              <div class="pcard__placeholder">KI</div>
-            </div>
-            <div class="pcard__body">
-              <div class="pcard__meta">
-                <span class="status status--ongoing">ongoing</span>
-                <span class="pcard__cat">conference</span>
-              </div>
-              <h3 class="pcard__title">7th Kenya International Scientific Lung Health Conference (KISLHC 2026)</h3>
-              <p class="pcard__summary">End-to-end communications, creative production and technology delivery for ReSoK's flagship scientific conference.</p>
-              <div class="pcard__foot">
-                <span>View case study <span class="arrow">→</span></span>
-              </div>
-            </div>
-          </a>
-
-          <a class="pcard" href="#case-bronchoscopy">
-            <div class="pcard__media">
-              <div class="pcard__placeholder">BR</div>
-            </div>
-            <div class="pcard__body">
-              <div class="pcard__meta">
-                <span class="status status--ongoing">ongoing</span>
-                <span class="pcard__cat">workshop</span>
-              </div>
-              <h3 class="pcard__title">Bronchoscopy and Pleural Training Workshops</h3>
-              <p class="pcard__summary">Communications, branding and technology support for specialist training workshops conducted across six Kenyan counties.</p>
-              <div class="pcard__foot">
-                <span>View case study <span class="arrow">→</span></span>
-              </div>
-            </div>
-          </a>
-
-          <a class="pcard" href="#case-symposium">
-            <div class="pcard__media">
-              <div class="pcard__placeholder">JA</div>
-            </div>
-            <div class="pcard__body">
-              <div class="pcard__meta">
-                <span class="status status--completed">completed</span>
-                <span class="pcard__cat">conference</span>
-              </div>
-              <h3 class="pcard__title">Joseph Aluoch Lung Health Symposium</h3>
-              <p class="pcard__summary">Communications campaign, event branding, and conference technology delivery for annual lung health symposium.</p>
-              <div class="pcard__foot">
-                <span>View case study <span class="arrow">→</span></span>
-              </div>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CASE STUDY: ReSoK Digital Transformation -->
-    <section id="case-resok" class="section">
-      <div class="container">
-        <div class="case-study reveal">
-          <span class="eyebrow">Case study · Technology</span>
-          <h1>ReSoK Digital Transformation & Enterprise Systems</h1>
-          <p style="font-size: 1.2rem; font-family: var(--f-serif); color: var(--c-text); line-height: 1.4;">
-            Independently architected, built and deployed ReSoK's internal digital ecosystem — public website, admin suite, membership platform, conference systems and staff portal.
-          </p>
-
-          <div class="case-study__meta">
-            <div>
-              <dt>Status</dt>
-              <dd class="status status--ongoing">ongoing</dd>
-            </div>
-            <div>
-              <dt>Started</dt>
-              <dd>August 2026</dd>
-            </div>
-            <div>
-              <dt>Category</dt>
-              <dd>Technology · Digital Transformation</dd>
-            </div>
-          </div>
-
-          <h2>Context</h2>
-          <p>
-            The Respiratory Society of Kenya (ReSoK) required a coherent digital ecosystem to support its growing membership, conference programme and internal operations. Prior to 2026, these functions were fragmented across disconnected tools and manual processes.
-          </p>
-
-          <h2>Objectives</h2>
-          <ul>
-            <li>Unify membership, registration, abstract management and internal workflows under a single architecture</li>
-            <li>Provide a public-facing website and secure internal systems for staff and leadership</li>
-            <li>Support conference delivery — online registration, delegate management, abstract review and on-site technology</li>
-            <li>Establish scalable infrastructure that can grow with the organisation</li>
-          </ul>
-
-          <h2>My role</h2>
-          <p>
-            I independently handled the architecture, design, development, deployment and ongoing technical administration of the ecosystem. This included requirements analysis, system design, frontend and backend development, database design, security implementation, deployment, and continuous maintenance and iteration.
-          </p>
-
-          <h2>Responsibilities</h2>
-          <ul>
-            <li>Software architecture and system design</li>
-            <li>Frontend and backend development</li>
-            <li>Database design, authentication and role-based access control</li>
-            <li>Integration of online payments and email systems</li>
-            <li>Deployment, security, backups and recovery</li>
-            <li>Ongoing maintenance, iteration and staff support</li>
-            <li>ICT infrastructure management and technical operations</li>
-          </ul>
-
-          <h2>Deliverables</h2>
-          <ul>
-            <li>Public website with content management</li>
-            <li>Internal Admin Suite for organisational operations</li>
-            <li>Staff Portal with role-based access</li>
-            <li>Membership management platform</li>
-            <li>Conference registration and abstract management system</li>
-            <li>Helpdesk and ticketing system</li>
-            <li>ICT operations and infrastructure layer</li>
-          </ul>
-
-          <h2>Status</h2>
-          <p>
-            Development began in August 2026, with the first modules launched in September 2026. Several modules are live and in active use; others are being rolled out iteratively. The system is maintained and extended continuously based on organisational needs and feedback.
-          </p>
-          <p>
-            This represents a significant digital transformation for ReSoK — moving from fragmented, manual processes to an integrated digital ecosystem that supports the organisation's growth and operational effectiveness.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CASE STUDY: KISLHC 2026 -->
-    <section id="case-kislhc" class="section section--soft">
-      <div class="container">
-        <div class="case-study reveal">
-          <span class="eyebrow">Case study · Conference</span>
-          <h1>7th Kenya International Scientific Lung Health Conference (KISLHC 2026)</h1>
-          <p style="font-size: 1.2rem; font-family: var(--f-serif); color: var(--c-text); line-height: 1.4;">
-            End-to-end communications, creative production and technology delivery for ReSoK's flagship scientific conference.
-          </p>
-
-          <div class="case-study__meta">
-            <div>
-              <dt>Status</dt>
-              <dd class="status status--ongoing">ongoing</dd>
-            </div>
-            <div>
-              <dt>Category</dt>
-              <dd>Conference · Communications · Technology</dd>
-            </div>
-          </div>
-
-          <h2>Overview</h2>
-          <p>
-            KISLHC is ReSoK's flagship annual scientific conference, bringing together respiratory health professionals, researchers, and stakeholders. My role encompasses communications strategy, creative production, and conference technology delivery.
-          </p>
-
-          <h2>Communications</h2>
-          <ul>
-            <li>Digital communications strategy and campaign execution</li>
-            <li>Social media management and audience engagement</li>
-            <li>Conference website content and updates</li>
-            <li>Newsletter and email communications to delegates</li>
-            <li>Institutional announcements and stakeholder updates</li>
-          </ul>
-
-          <h2>Creative production</h2>
-          <ul>
-            <li>Conference branding and visual identity</li>
-            <li>Posters, banners, and promotional materials</li>
-            <li>Presentation and slide design</li>
-            <li>Programme book design and production, where assigned</li>
-          </ul>
-          <h2>Digital and technical support</h2>
-          <p>Conference communications and technology support are described here at the level supplied. Add verified examples of website content, registration workflows, on-site technical coordination, audiovisual or hybrid support, and documentation when project records are available.</p>
-          <h2>Evidence and outcomes</h2>
-          <p>Project images, campaign examples, links, and verified outcomes are still needed to complete this case study.</p>
-        </div>
-      </div>
-    </section>
-    <section id="experience" class="section section--soft"><div class="container"><header class="section__head reveal"><span class="eyebrow">Experience</span><h2>Communications and IT Officer</h2><p>Respiratory Society of Kenya (ReSoK) · March 2024–Present · Kenya</p></header><article class="experience-card reveal"><p>Leading the organisation’s Communications and IT functions, combining strategic planning with hands-on delivery across institutional communications, creative production, digital systems and event technology.</p><h3>Strategic communications</h3><p>Digital communications strategy, social media, editorial planning, newsletters, campaigns, institutional storytelling, website content, audience engagement and performance monitoring.</p><h3>Creative design and multimedia</h3><p>Graphic and social content, conference branding, promotional materials, infographics, presentations, video editing and post-production, creative direction, and coordination of event documentation.</p><h3>Information technology and digital operations</h3><p>Website and systems development, databases, APIs, access control, membership and conference platforms, abstract workflows, payment-related workflows, helpdesk tools, deployment, maintenance, hosting, backups, security practices, IT assets, procurement coordination and technical support.</p><h3>Conference and programme support</h3><p>Digital event platforms, registration, delegate information, on-site ICT coordination, audiovisual and presentation systems, webinar support, training communications, stakeholder coordination and programme documentation.</p></article></div></section>
-    <section id="skills" class="section"><div class="container"><header class="section__head reveal"><span class="eyebrow">Skills and capabilities</span><h2>Connected disciplines, practical delivery.</h2></header><div class="tech-grid"><article class="skill-group"><h3>Communications</h3><p>Strategic and digital communications, social media, content and editorial planning, newsletters, campaigns, institutional storytelling and stakeholder communications.</p></article><article class="skill-group"><h3>Creative</h3><p>Graphic design, visual communication, event branding, infographics, video editing, multimedia production and presentation design.</p></article><article class="skill-group"><h3>Technology</h3><p>Web and software development, databases, API integration, deployment, website administration, IT infrastructure, support and digital operations.</p></article><article class="skill-group"><h3>Tools and technologies</h3><p>Python, JavaScript, HTML, CSS, PHP, SQL, C++; Bootstrap; Git and GitHub; Claude and Codex; Illustrator, Canva, Premiere Pro and CapCut.</p></article><article class="skill-group"><h3>Project and event delivery</h3><p>Conference technology, digital event management, workshop support, technical coordination and cross-functional collaboration.</p></article></div></div></section>
-    <section id="education" class="section section--soft"><div class="container"><header class="section__head reveal"><span class="eyebrow">Education and certifications</span><h2>Learning in communications and technology.</h2></header><div class="tech-grid"><article class="skill-group"><h3>KEMU</h3><p>Business Information Technology</p><p>Journalism and Mass Communication</p><p>Dates and programme status to be confirmed.</p></article><article class="skill-group"><h3>Additional learning</h3><ul><li>ALX Africa — Virtual Assistant</li><li>freeCodeCamp — JavaScript Libraries</li><li>freeCodeCamp — Front End Development</li><li>freeCodeCamp — Responsive Web Design</li></ul><p>Certificate links can be added when supplied.</p></article></div></div></section>
-    <section id="partnerships" class="section"><div class="container"><header class="section__head reveal"><span class="eyebrow">Collaborative work</span><h2>Healthcare and development-sector engagements.</h2><p>Organisations encountered through ReSoK activities. This list describes institutional contexts, not direct employment or ownership of partnerships.</p></header><p>AstraZeneca · Cipla · Glenmark · Amref Health Africa · Ministry of Health · National Tuberculosis, Leprosy and Lung Disease Programme · Clinton Health Access Initiative · Centre for Health Solutions · KEMRI · Light Consortium · Stop TB Partnership · PS Kenya · Fujifilm · County governments.</p></div></section>
-    <section id="contact" class="section section--soft"><div class="container"><header class="section__head reveal"><span class="eyebrow">Contact</span><h2>Let’s build useful work together.</h2><p>Open to communications and technology opportunities, collaborations, and project work.</p></header><div class="evidence-note">Email and LinkedIn details are still needed. <a href="https://github.com/Moses-Alembi" target="_blank" rel="noopener">GitHub</a> · <a href="https://drive.google.com/file/d/1_1BzlTmCK4g2F5y2nk4avXQRespHZ2QZ/view?usp=sharing" target="_blank" rel="noopener">Download CV</a>. A contact form needs a configured form provider.</div><p>Based in Kenya</p></div></section>
-    <footer class="footer"><div class="container footer__inner"><div><div class="footer__tag">Communications. Creativity. Technology.</div><div class="footer__meta">Kenya · Portfolio</div></div><div class="footer__meta">© <span id="year"></span></div></div></footer>
+  <section class="technology-section r-p" id="technology"><div class="container"><div class="section-heading"><p class="section-kicker">Technology and digital solutions</p><h2>Build useful systems, then keep them working.</h2><p>My work combines software and web development with organisational IT operations. The ReSoK case study includes a visual system map and phased release status.</p></div><div class="row tech-cards"><div class="col-md-6"><article class="tech-card"><h3>Web and applications</h3><p>Public website, Admin Suite, Staff Portal, membership platform, conference and registration systems, abstract management and helpdesk tools.</p></article></div><div class="col-md-6"><article class="tech-card"><h3>Operations and infrastructure</h3><p>Deployment, domains and hosting, backups, access control, maintenance, integrations, technical support and ICT operations.</p></article></div></div><p class="tech-stack"><strong>Programming:</strong> Python, JavaScript, HTML, CSS, PHP, SQL and C++.</p><p class="tech-stack"><strong>Frameworks and development:</strong> Bootstrap, Git, GitHub, development environments, Claude and Codex.</p><p class="tech-stack"><strong>Creative tools:</strong> Adobe Illustrator, Canva, Adobe Premiere Pro and CapCut.</p><p><a href="#case-resok">View the system map and release status in the ReSoK case study ↓</a></p></div></section>
+  <section class="partnership-section bg-sec r-p" id="partnerships"><div class="container"><div class="section-heading"><p class="section-kicker">Partnerships and collaboration</p><h2>Multi-stakeholder work through ReSoK.</h2><p>These organisations appear in the context of ReSoK programmes and events. They were not my employers, and I do not claim to have personally managed every relationship.</p></div><div class="partner-groups"><article><h3>Workshops and training</h3><p>AstraZeneca, host hospitals, clinical teams and training partners.</p></article><article><h3>Symposia and conferences</h3><p>Ministry of Health, National Tuberculosis, Leprosy and Lung Disease Programme, KEMRI, Centre for Health Solutions, Stop TB Partnership, Amref Health Africa and other participating institutions.</p></article><article><h3>Wider health programmes</h3><p>Cipla, Glenmark, Clinton Health Access Initiative, Light Consortium, PS Kenya, Fujifilm, county governments and other organisations encountered through ReSoK activities.</p></article></div><p>My contribution across collaborations is communications, creative production, digital support and event coordination within ReSoK’s work.</p></div></section>
+  <section class="skills-section r-p" id="skills"><div class="container"><div class="section-heading"><p class="section-kicker">Skills and capabilities</p><h2>Four connected areas of practice.</h2></div><div class="skill-groups"><article><h3>Communications</h3><p>Strategic and digital communications, social media, content and editorial planning, newsletters, campaigns, institutional storytelling and stakeholder communication.</p></article><article><h3>Creative</h3><p>Graphic design, visual communication, event branding, infographics, video editing, multimedia production and presentation design.</p></article><article><h3>Technology</h3><p>Web and software development, databases, integrations, deployment, website administration, IT infrastructure, technical support and digital operations.</p></article><article><h3>Project and event delivery</h3><p>Conference technology, digital event management, training and workshop support, technical coordination and cross-functional collaboration.</p></article></div><p class="skill-note">Skills are demonstrated through the project work above; no percentage ratings are used.</p></div></section>
+  <section class="education-section r-p" id="education"><div class="container"><div class="section-heading"><p class="section-kicker">Education and continuing learning</p><h2>Communications and technology foundations.</h2></div><div class="row"><div class="col-md-6"><article class="education-card"><h3>KEMU</h3><p>Business Information Technology</p><p>Journalism and Mass Communication</p></article></div><div class="col-md-6"><article class="education-card"><h3>Professional learning</h3><ul><li>ALX Africa — Virtual Assistant</li><li>freeCodeCamp — JavaScript Libraries</li><li>freeCodeCamp — Front End Development</li><li>freeCodeCamp — Responsive Web Design</li></ul></article></div></div></div></section>
+  <section class="contact-section r-p bg-sec" id="contact"><div class="container"><div class="section-heading"><p class="section-kicker">Contact</p><h2>Let’s work on something useful.</h2><p>For communications, technology and digital transformation opportunities, project collaborations and creative work.</p></div><div class="contact-links"><a href="mailto:alembimoses54@gmail.com">alembimoses54@gmail.com</a><a href="tel:+254769344590">+254 769 344 590</a><span>Nairobi, Kenya</span><a href="https://github.com/Moses-Alembi" target="_blank" rel="noopener">GitHub profile ↗</a></div></div><form class="contact-form-lite" action="https://formsubmit.co/alembimoses54@gmail.com" method="POST"><input type="hidden" name="_subject" value="Portfolio enquiry — Moses Alembi"><label for="contact-name">Name</label><input id="contact-name" name="name" autocomplete="name" required><label for="contact-email">Email</label><input id="contact-email" type="email" name="email" autocomplete="email" required><label for="contact-message">How can I help?</label><textarea id="contact-message" name="message" required></textarea><button type="submit">Send message</button></form></section>
   </main>
-  <script>
-    document.addEventListener('DOMContentLoaded',()=>{const nav=document.querySelector('.nav'),toggle=document.querySelector('.nav__toggle');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu')});document.querySelectorAll('.nav__link,.nav__cta').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('is-open');toggle.setAttribute('aria-expanded','false')}));const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.nav__link').forEach(a=>a.classList.toggle('is-active',a.hash==='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});document.querySelectorAll('main section[id]').forEach(s=>spy.observe(s));document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('is-active',b===button));document.querySelectorAll('.gallery-item').forEach(item=>item.hidden=filter!=='all'&&item.dataset.category!==filter)}));document.querySelectorAll('.gallery-item').forEach(item=>item.addEventListener('click',()=>{const dialog=document.createElement('dialog');dialog.className='lightbox';dialog.innerHTML='<button aria-label="Close">×</button><p>'+item.textContent.trim()+'</p><p>Evidence image required</p>';document.body.append(dialog);dialog.showModal();dialog.querySelector('button').onclick=()=>dialog.close();dialog.addEventListener('close',()=>dialog.remove())}))});
-  </script>
+  <footer><div class="container h-100 d-flex align-items-center justify-content-center"><div class="text-center"><div class="r-icon"><ul class="list-inline"><li class="list-inline-item"><a href="https://github.com/Moses-Alembi" aria-label="GitHub"><i class="fab fa-github"></i></a></li><li class="list-inline-item"><a href="https://www.facebook.com/profile.php?id=100088572258466" aria-label="Facebook"><i class="fab fa-facebook"></i></a></li><li class="list-inline-item"><a href="https://www.instagram.com/baby_moses/" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li></ul></div><p class="text-muted" style="font-size:14px;">© <span id="year"></span> Moses Alembi · Communications · Creativity · Technology</p></div></div></footer>
+
+
+
+
+  <script src="lib/jquery-3.3.1.min.js"></script>
+  <script src="lib/popper.min.js"></script>
+  <script src="lib/bootstrap/js/bootstrap.min.js"></script>
+  <script src="lib/jquery.smooth-scroll.js"></script>
+  <script src="lib/imagesloaded.pkgd.min.js"></script>
+  <script src="lib/owl.carousel.min.js"></script>
+  <script src="lib/typed.js"></script>
+  <script src="lib/jquery.waypoints.min.js"></script>
+  <script src="lib/jquery.filterizr.min.js"></script>
+  <script src="js/app.js"></script>
+  <script>document.addEventListener("DOMContentLoaded",function(){document.getElementById("year").textContent=new Date().getFullYear();document.querySelectorAll("a[href^=\"#case-\"]").forEach(function(a){a.addEventListener("click",function(){var item=document.querySelector(a.getAttribute("href"));if(item)item.open=true;});});document.querySelectorAll(".navbar-nav .nav-link").forEach(function(a){a.addEventListener("click",function(){if(window.jQuery)jQuery(".navbar-collapse").collapse("hide");});});});</script>
+
 </body>
 </html>
