@@ -8,6 +8,7 @@ $(window).on('load',function(){
 
 $(window).on('scroll',function(){
   var scroll = $(window).scrollTop();
+
   if(scroll >=50){
     $(".sticky").addClass("stickyadd");
   }else{
@@ -69,7 +70,7 @@ var filterizd = $('.filter-container').filterizr({
 
 
   var typed = new Typed(".element", {
-  strings: ["a Communications and IT Officer", "a Digital Communications Professional", "a Creative Media Producer", "a Technology Professional"],
+  strings: ["Moses Alembi", "a Communications Professional", "a Creative Producer", "a Digital Systems Professional"],
   smartBackspace: true,
    typeSpeed: 100,
    backSpeed: 100,
